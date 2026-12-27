@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=OpenHands
+Exec=ravn-launch-webapp "https://app.all-hands.dev/canvas/"
+Terminal=false
+Type=Application
+Icon=openhands
+StartupNotify=true
+StartupWMClass=chrome-app.all-hands.dev__canvas_-Default
